@@ -24,3 +24,5 @@ jobs:
         run: python -m compileall -q datacore.py
       - name: Run repository selftest
         run: python selftest.py
+      - name: Run portability test suite
+        run: python -B tests/test_portability.py
