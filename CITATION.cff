@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "szl-data-core"
+abstract: "Sovereign estate data layer: pure-stdlib Python + SQLite WAL entity/receipt core. Fail-closed, receipt-verified, MEASURED != PASS."
+type: software
+authors:
+  - name: "SZL Holdings"
+repository-code: "https://github.com/szl-holdings/szl-data-core"
