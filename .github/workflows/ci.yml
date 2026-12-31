@@ -26,3 +26,7 @@ jobs:
         run: python selftest.py
       - name: Run portability test suite
         run: python -B tests/test_portability.py
+      - name: Run offline vector research controls
+        run: |
+          python -B -m unittest discover -s tests -p test_vector_reference.py
+          python -B -O -m unittest discover -s tests -p test_vector_reference.py
